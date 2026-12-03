@@ -3,3 +3,25 @@ node_modules/
 
 backend/node_modules/
 node_modules/
+
+# Jenkins agent
+agent.jar
+
+# Terraform generated files
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+terraform/crash.log
+terraform/override.tf
+terraform/override.tf.json
+terraform/*_override.tf
+terraform/*_override.tf.json
+
+# SSH private keys
+*.pem
+id_rsa
+id_ed25519
+
+# Accidental Jenkins working directory
+\	/
